@@ -1,0 +1,14 @@
+body {
+    margin: 20px 100px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+div {
+    background-image: url(images/image-hero-coffeepress.jpg);
+    background-size: cover;
+    width: 100px;
+    height: 500px;
+}
